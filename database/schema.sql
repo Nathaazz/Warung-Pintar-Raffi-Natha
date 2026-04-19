@@ -1,0 +1,4 @@
+CREATE TABLE barang (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    nama VARCHAR(100)
+);
